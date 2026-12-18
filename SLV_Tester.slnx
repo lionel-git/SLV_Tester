@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GUI/GUI.csproj" />
+  <Project Path="Pricer/Pricer.csproj" />
+</Solution>
